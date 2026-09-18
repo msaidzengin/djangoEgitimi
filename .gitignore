@@ -1,7 +1,13 @@
-*.pyc
-*~
-__pycache__
-myenv
+__pycache__/
+*.py[cod]
+*.sqlite3
 db.sqlite3
+.venv/
+venv/
+myenv/
+.env
+staticfiles/
 /static
 .DS_Store
+.idea/
+.vscode/
